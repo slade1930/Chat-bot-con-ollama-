@@ -1,0 +1,16 @@
+{
+  "name": "slazx",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash tools/dev.sh",
+    "dev:api": "pnpm --filter @slazx/api dev",
+    "dev:web": "pnpm --filter @slazx/web dev",
+    "build": "pnpm --filter @slazx/web build",
+    "typecheck": "pnpm --filter @slazx/web typecheck",
+    "lint": "pnpm --filter @slazx/web lint"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
